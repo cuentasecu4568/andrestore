@@ -4,7 +4,7 @@ Monorepositorio de AndreStore. Incluye la tienda Next.js en `WebApp/AndreStore/C
 
 ## Publicar la tienda
 
-La tienda está preparada para Vercel. Al importar este repositorio, selecciona `WebApp/AndreStore/ClientApp` como **Root Directory**. Consulta la [guía de despliegue de la tienda](WebApp/AndreStore/ClientApp/README.md) para configurar MySQL, Wompi y el webhook.
+La tienda está preparada para Vercel. Al importar este repositorio, selecciona `WebApp/AndreStore/ClientApp` como **Root Directory**. Consulta la [guía de despliegue de la tienda](WebApp/AndreStore/ClientApp/README.md) para configurar Supabase/PostgreSQL, Wompi y el webhook.
 
 ## Configuración sensible
 
