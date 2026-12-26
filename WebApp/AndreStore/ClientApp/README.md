@@ -13,6 +13,7 @@ npm run dev
 ```
 
 Completa `.env.local` con la URL del pooler de PostgreSQL de Supabase en modo transacción. Para habilitar pedidos, ejecuta `../../../database/migrations/20261224_wompi_orders.sql` en el SQL Editor de Supabase y configura los IDs de producto de Central One. No subas `.env.local` ni compartas llaves en el chat.
+La conexión valida TLS usando el certificado raíz público de Supabase incluido en `app/lib/supabase-root-ca.crt`.
 
 Verificaciones antes de desplegar:
 
